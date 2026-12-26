@@ -6,12 +6,15 @@ public class Main {
 
         Scanner scanner = new Scanner(System.in);
   int [] arr={2, 3, 4, 5, 7, 8};
+  String s = "race a car";
+       System.out.println(isPalindrome(s) ); ;
 //        findSeconed(arr);
 //        Checkanagrams(scanner);
 //        dublicatedInArray(arr);
 //checkPalindrome("madam");
 //        missingNumber(arr);
-        shiftArray(arr,-2);
+        // shiftArray(arr,-2);
+
 
         scanner.close();
     }
@@ -153,6 +156,12 @@ public class Main {
      }
 
  }
+    public static boolean isPalindrome(String s) {
+        boolean value=false;
+        s=s.toLowerCase().replaceAll("[^a-zA-Z0-9]", "").replaceAll("\\s+", "");
+        String reversed = new StringBuilder(s).reverse().toString();       
+return s.equals(reversed);
+    }
 
 
 }
